@@ -5,8 +5,9 @@ maintains this site. The public entry point for agents is
 [AGENTS.md](AGENTS.md).
 
 Static GitHub Pages site for https://repani.com: the Repani Limited
-company page plus the project index, served from this repo (`main`,
-root, custom domain in `CNAME`).
+site (the root page, the Fleet Engineer and Decision Desk
+definitions, the legal pages) and the Go vanity import, served from
+this repo (`main`, root, custom domain in `CNAME`).
 
 ## Role
 
