@@ -26,9 +26,11 @@ repo; the working copy that builds the site has them in `.voice/`,
 which git ignores. A session without them stops and asks. Neither
 file, nor anything quoted from them, is ever committed here.
 
-Content sources stay in the project repos (`../repani/*/README.md`,
-their `.t` documents); the site links to or renders them, it never
-forks the text.
+The site does not link to the public packages at present (decision
+log, 2026-11-21). Project documentation is never copied here: its
+source of truth is the project repos (`../repani/*/README.md`, their
+`.t` documents), and the site may link to or render it, never fork
+the text.
 
 ## Invariants
 
